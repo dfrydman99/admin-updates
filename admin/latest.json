@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "notes": "App searches match app name (case-insensitive); app name shown first everywhere. Pre-approved tab: search installed apps and tap + to pre-approve. Approving a request asks whether to also pre-approve it.",
-  "apkUrl": "https://github.com/dfrydman99/admin-updates/releases/download/admin-v19/admin.apk",
-  "sha256": "6fe82a83968252b4f53081dbcaf78d7480fa74bedc86be4afa445d7b480d7711"
+  "versionCode": 20,
+  "versionName": "2.9",
+  "notes": "Much lighter on battery: the app no longer stays connected in the background after you leave it; alerts still arrive instantly by push. New alerts no longer clear earlier unread ones. New Block Gemini setting (Tiq M5).",
+  "apkUrl": "https://github.com/dfrydman99/admin-updates/releases/download/admin-v20/admin.apk",
+  "sha256": "4919bd3eeb9537bfcb62742ba52226c307849ad6847b4746c5e9d6a21b7d2411"
 }
